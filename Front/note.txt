@@ -1,0 +1,2 @@
+coté admin : commande, historique, [filtre @ abonement, commande], dashboard
+coté client : [filtre @ abonement, commande], [post cmd, tsy mihaina ny stock], historique

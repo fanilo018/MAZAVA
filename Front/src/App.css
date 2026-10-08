@@ -1,0 +1,25 @@
+@font-face {
+  font-family: "Poppins";
+  src: url(./assets/font/Poppins-Regular.ttf) format(truetype);
+  font-weight: 400;
+}
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+html {
+  scroll-behavior: smooth;
+  /* -webkit-user-select: none; */
+  font-size: 16px;
+}
+*::selection {
+  background-color: #fecd1a;
+  color: #141063;
+}
+
+body {
+  font-family: "Poppins";
+}

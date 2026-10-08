@@ -1,0 +1,43 @@
+.input {
+  border: 0.0625rem solid #cacfd4e3;
+  min-height: 2.25rem;
+  font-size: 0.9rem;
+  padding-left: calc(2.25rem / 4.5);
+  padding-right: calc(2.25rem / 4.5);
+  border-radius: 0.25rem;
+  outline: none;
+  &::placeholder {
+    color: #959697;
+  }
+}
+
+.input:focus {
+  --tw-shadow: 0 3px 4px -1px rgb(0 0 0 / 0.1), 0 2px 3px -2px rgb(0 0 0 / 0.1);
+  --tw-shadow-colored: 0 4px 6px -1px var(--tw-shadow-color),
+    0 2px 4px -2px var(--tw-shadow-color);
+  box-shadow: var(--tw-ring-offset-shadow, 0 0 #0000),
+    var(--tw-ring-shadow, 0 0 #0000), var(--tw-shadow);
+  border: 0.0625rem solid #abadaf;
+}
+
+.btn {
+  border: 1px solid transparent;
+  min-height: 2.25rem;
+  font-size: 0.9rem;
+  padding-left: calc(2.25rem / 4.5);
+  padding-right: calc(2.25rem / 4.5);
+  border-radius: 0.25rem;
+  /* background-color: rgb(0, 153, 255); */
+  cursor: pointer;
+  transition: 0.125s ease-in-out;
+  /* color: white; */
+}
+
+.btn:hover {
+  background-color: #058ae2;
+  --tw-shadow: 0 3px 4px -1px rgb(0 0 0 / 0.1), 0 2px 3px -2px rgb(0 0 0 / 0.1);
+  --tw-shadow-colored: 0 4px 6px -1px var(--tw-shadow-color),
+    0 2px 4px -2px var(--tw-shadow-color);
+  box-shadow: var(--tw-ring-offset-shadow, 0 0 #0000),
+    var(--tw-ring-shadow, 0 0 #0000), var(--tw-shadow);
+}

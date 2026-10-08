@@ -1,0 +1,73 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  html {
+    font-family: "Poppins";
+  }
+  body {
+    background: #f1f1f1;
+  }
+  h1 {
+    @apply text-xl;
+  }
+}
+
+.link {
+  @apply px-2 py-1 rounded-md border gap-6 flex items-center md:cursor-pointer cursor-default duration-300 font-medium;
+}
+
+* {
+  @apply text-neutral-700;
+}
+
+.active,
+.active i,
+.active span {
+  @apply bg-blue-100 text-blue-500;
+}
+
+.p-autocomplete-input {
+  border: 0.0625rem solid #cacfd4e3;
+  min-height: 2.25rem;
+  width: 100%;
+  font-size: 0.9rem;
+  padding-left: calc(2.25rem / 4.5);
+  padding-right: calc(2.25rem / 4.5);
+  border-radius: 0.25rem;
+  outline: none;
+  &::placeholder {
+    color: #959697;
+  }
+}
+
+.p-autocomplete-input:focus {
+  --tw-shadow: 0 3px 4px -1px rgb(0 0 0 / 0.1), 0 2px 3px -2px rgb(0 0 0 / 0.1);
+  --tw-shadow-colored: 0 4px 6px -1px var(--tw-shadow-color),
+    0 2px 4px -2px var(--tw-shadow-color);
+  box-shadow: var(--tw-ring-offset-shadow, 0 0 #0000),
+    var(--tw-ring-shadow, 0 0 #0000), var(--tw-shadow);
+  border: 0.0625rem solid #abadaf;
+}
+
+.lista {
+  background-image: url(./assets/images/blog-left-dec.jpg);
+  background-repeat: no-repeat;
+  background-position: right;
+  background-size: 60%;
+}
+
+.auth {
+  background: url(./assets/images/cables-electriques.avif);
+  background-size: cover;
+  background-repeat: no-repeat;
+  background-position: center;
+}
+
+.back {
+  background: url(./assets/images/cables-electriques.avif);
+  background-size: cover;
+  background-repeat: no-repeat;
+  background-position: center;
+}
