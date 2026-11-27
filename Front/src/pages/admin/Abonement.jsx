@@ -261,8 +261,8 @@ function Abonement() {
   return (
     <div className="px-4 pb-6 relative h-[100dvh] overflow-x-hidden scrollbar-thin scrollbar-tract-white scrollbar-thumb-slate-100">
       <div className="bg-[#f3f3f3] border-b border-neutral-300 pt-3 mb-4 sticky top-0">
-        <h1 className="font-bold mb-3">Abonement</h1>
-        <div className="flex items-center justify-between py-4 gap-10">
+        <h1 className="mb-3 font-bold">Abonements</h1>
+        <div className="flex items-center justify-between gap-10 py-4">
           <div className="flex gap-5">
             <Input
               placeholder={"Recherche . . ."}
@@ -294,7 +294,7 @@ function Abonement() {
       <div className="flex flex-col gap-4">
         {allAbonements.length > 0 ? (
           allAbonements.map((a) => (
-            <div className="border bg-white flex lista">
+            <div className="flex bg-white border lista">
               <div className="px-4 py-2 flex-1 border-dashed border-[#141063] border-r">
                 {/* <small># Clients</small> */}
                 <div className="flex flex-col">
@@ -342,13 +342,13 @@ function Abonement() {
                   ) : (
                     <span className="text-red-500">
                       En retard{" "}
-                      <i className="mdi text-red-500 mdi-close-circle"></i>{" "}
+                      <i className="text-red-500 mdi mdi-close-circle"></i>{" "}
                     </span>
                   )}
                 </div>
               </div>
               <div className="px-4 py-2 w-60">
-                <div className="pt-2 flex gap-4">
+                <div className="flex gap-4 pt-2">
                   <Button
                     onClick={() => facture(a)}
                     value={"Facture"}
@@ -361,9 +361,9 @@ function Abonement() {
             </div>
           ))
         ) : (
-          <div className="flex items-center flex-col justify-center border shadow-md p-4 bg-white">
+          <div className="flex flex-col items-center justify-center p-4 bg-white border shadow-md">
             <img src={img} style={{ translate: "0 -0.3rem" }} alt="" />
-            <span className="text-red-500 mt-2">
+            <span className="mt-2 text-red-500">
               La liste des abonement est vide
             </span>
           </div>
@@ -373,7 +373,7 @@ function Abonement() {
       {/* //! MODAL CREATE */}
       {isNew && (
         <div className="fixed top-0 left-0 w-full h-full bg-black/50 flex justify-center items-center z-[999]">
-          <div className="bg-white w-96 relative p-8">
+          <div className="relative p-8 bg-white w-96">
             <i
               className="mdi mdi-close-circle text-red-500 text-2xl cursor-pointer absolute top-1.5 right-2"
               onClick={() => {
@@ -480,14 +480,14 @@ function Abonement() {
               }}
             ></i>
             <div id="facture" className="p-8" ref={componentRef}>
-              <h1 className="text-center font-mono">Facture</h1>
+              <h1 className="font-mono text-center">Facture</h1>
               <hr className="my-4" />
               <div style={{ fontFamily: "monospace" }}>
                 <div className="flex mb-8 items-center gap-[1.5rem] font-medium border-b-2 border-[#FECD1A] pb-1">
                   <img
                     src={logo}
                     alt=""
-                    className="w-10 object-cover h-14 border-none"
+                    className="object-cover w-10 border-none h-14"
                     style={{ translate: "0 -10px" }}
                   />
                   <h1 className="font-extrabold text-2xl whitespace-pre text-[#141063]">
@@ -576,7 +576,7 @@ function Abonement() {
               </div>
             </div>
 
-            <div className="flex gap-4 justify-end">
+            <div className="flex justify-end gap-4">
               {isPayed ? (
                 <Button
                   value={"Non payer"}
@@ -608,9 +608,9 @@ function Abonement() {
                 />
               )}
             </div>
-            <div className="border py-2 px-3 mt-8 rounded-sm border-red-500 flex justify-between items-center">
-              <div className="flex gap-2 items-center">
-                <i className="mdi mdi-information text-2xl text-red-500"></i>
+            <div className="flex items-center justify-between px-3 py-2 mt-8 border border-red-500 rounded-sm">
+              <div className="flex items-center gap-2">
+                <i className="text-2xl text-red-500 mdi mdi-information"></i>
                 <span className="text-red-500">
                   Veuiller imprimer le facture avant de le terminer
                 </span>
